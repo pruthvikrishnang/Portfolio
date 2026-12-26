@@ -17,7 +17,7 @@ Personal developer portfolio for **Pruthvi Krishna N G** — B.Tech (Hons.) CSE 
 
 - **Role-Routed Signal Bus (`/for/[role]`):** Interactive role switcher (`Applied AI / LLM`, `SDE`, `Full Stack`, `Researcher`, `Content & Media`) with shareable URLs and role-tailored resume PDFs.
 - **Capsule Hub Walkthrough:** Interactive context-handoff simulation demonstrating multi-LLM context serialization.
-- **Live GitHub Sync & Contribution Activity:** Server-fetched repo metadata, 52-week green contribution graph, and live Bengaluru (`IST`) clock.
+- **Live GitHub Sync & Contribution Activity:** Server-fetched repo metadata, 26-week green contribution graph, and live Bengaluru (`IST`) clock.
 - **Proof-Linked Skills & 157-Badge Explorer:** Every proven skill links to concrete evidence, plus a lazy-loaded Grid & draggable 60fps Canvas Orbit explorer for 157 Google Cloud Arcade & Skill Badges.
 - **`⌘K` / `Ctrl+K` Command Palette:** Keyboard-first quick navigation across roles, sections, theme, email copy, and resume download.
 
