@@ -11,7 +11,7 @@ export const SITE_CONFIG = {
   skillsProfileUrl:
     "https://www.skills.google/public_profiles/ba74db92-3bac-48eb-bcac-817515ef0ac9",
   canonicalBaseUrl:
-    process.env.NEXT_PUBLIC_SITE_URL || "https://pruthvi-portfolio.vercel.app",
+    process.env.NEXT_PUBLIC_SITE_URL || "https://portfolio-lac-one-l0z53e2lrt.vercel.app",
   headline: "Applied AI & Full-Stack Engineer",
   openingStatement:
     "Second-year B.Tech CSE (AI/ML, Finance minor) student at RV University (9.19 CGPA). I build LLM agents, CLI-native developer workflows, full-stack web & mobile products, and ESP32 hardware systems that talk to the web.",

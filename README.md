@@ -3,8 +3,8 @@
 Personal developer portfolio for **Pruthvi Krishna N G** — B.Tech (Hons.) CSE (AI/ML, Finance Minor) student at **RV University, Bengaluru** (`9.19 CGPA`, Merit Scholar). Focused on Applied AI / LLM Engineering, CLI-first developer tooling, full-stack web & mobile apps, and hardware-to-web systems.
 
 - **Repository:** [github.com/pruthvikrishnang/Portfolio](https://github.com/pruthvikrishnang/Portfolio)
-- **Live (Vercel):** `https://<your-vercel-domain>.vercel.app` *(add URL after deployment)*
-- **Static Mirror (GitHub Pages):** `https://pruthvikrishnang.github.io/Portfolio/` *(add/verify after Pages deployment)*
+- **Live (Vercel):** [portfolio-lac-one-l0z53e2lrt.vercel.app](https://portfolio-lac-one-l0z53e2lrt.vercel.app)
+- **Static Mirror (GitHub Pages):** [pruthvikrishnang.github.io/Portfolio](https://pruthvikrishnang.github.io/Portfolio/)
 
 ## Tech Stack
 
