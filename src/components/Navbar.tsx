@@ -5,10 +5,11 @@ import Link from "next/link";
 import { Command, FileDown, Moon, Sun, Menu, X } from "lucide-react";
 import { SITE_CONFIG } from "@/data/site";
 import { useActiveRole } from "@/components/RoleContext";
+import { withBasePath } from "@/lib/paths";
 
 export function Navbar() {
   const { activeRole } = useActiveRole();
-  const activeResumeHref = activeRole.resumeFile;
+  const activeResumeHref = withBasePath(activeRole.resumeFile);
   const [theme, setTheme] = useState<"light" | "dark">("light");
   const [mounted, setMounted] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);

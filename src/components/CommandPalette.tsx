@@ -19,6 +19,7 @@ import {
 import { ROLES } from "@/data/roles";
 import { SITE_CONFIG } from "@/data/site";
 import { useActiveRole } from "@/components/RoleContext";
+import { withBasePath } from "@/lib/paths";
 
 interface CommandItem {
   id: string;
@@ -80,7 +81,7 @@ export function CommandPalette() {
         keywords: "resume cv pdf download",
         icon: "resume",
         run: () => {
-          window.open(activeRole.resumeFile, "_blank", "noopener,noreferrer");
+          window.open(withBasePath(activeRole.resumeFile), "_blank", "noopener,noreferrer");
           setOpen(false);
         },
       },
@@ -156,7 +157,7 @@ export function CommandPalette() {
       icon: "role",
       run: () => {
         setActiveRole(role);
-        window.history.replaceState(null, "", `/for/${role.slug}`);
+        window.history.replaceState(null, "", withBasePath(`/for/${role.slug}`));
         document.getElementById("hire-bus")?.scrollIntoView({ behavior: "smooth" });
         setOpen(false);
       },

@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Check, ExternalLink, FileDown, Share2 } from "lucide-react";
 import { ROLES, type RoleProfile } from "@/data/roles";
 import { useActiveRole } from "@/components/RoleContext";
+import { withBasePath } from "@/lib/paths";
 
 export function HireMeSignalBus() {
   const { activeRole, setActiveRole } = useActiveRole();
@@ -13,7 +14,7 @@ export function HireMeSignalBus() {
   function handleSelectRole(role: RoleProfile) {
     setActiveRole(role);
     if (typeof window !== "undefined") {
-      const targetPath = `/for/${role.slug}`;
+      const targetPath = withBasePath(`/for/${role.slug}`);
       if (window.location.pathname !== targetPath) {
         window.history.replaceState(null, "", targetPath);
       }
@@ -22,7 +23,7 @@ export function HireMeSignalBus() {
 
   async function handleCopyShareLink() {
     if (typeof window === "undefined") return;
-    const shareUrl = `${window.location.origin}/for/${activeRole.slug}`;
+    const shareUrl = `${window.location.origin}${withBasePath(`/for/${activeRole.slug}`)}`;
     try {
       await navigator.clipboard.writeText(shareUrl);
       setCopiedUrl(true);
@@ -205,7 +206,7 @@ export function HireMeSignalBus() {
               </p>
               <div className="mt-3 flex flex-wrap gap-2">
                 <a
-                  href={activeRole.resumeFile}
+                  href={withBasePath(activeRole.resumeFile)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-[4px] bg-[var(--accent-primary)] px-3 py-2 text-xs font-medium text-[var(--accent-primary-ink)] transition-opacity duration-150 hover:opacity-90"

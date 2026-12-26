@@ -4,10 +4,11 @@ import { useState } from "react";
 import { Check, Copy, ExternalLink, FileDown, Github, Linkedin, Mail, Phone } from "lucide-react";
 import { SITE_CONFIG } from "@/data/site";
 import { useActiveRole } from "@/components/RoleContext";
+import { withBasePath } from "@/lib/paths";
 
 export function ContactSection() {
   const { activeRole } = useActiveRole();
-  const activeResumeHref = activeRole.resumeFile;
+  const activeResumeHref = withBasePath(activeRole.resumeFile);
   const activeResumeLabel = activeRole.resumeLabel;
   const [copiedEmail, setCopiedEmail] = useState(false);
 

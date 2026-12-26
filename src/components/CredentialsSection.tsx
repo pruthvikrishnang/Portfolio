@@ -4,6 +4,7 @@ import { useState } from "react";
 import dynamic from "next/dynamic";
 import Image from "next/image";
 import { Award, Briefcase, ExternalLink, GraduationCap, Orbit as OrbitIcon, Trophy, X } from "lucide-react";
+import { withBasePath } from "@/lib/paths";
 import {
   ACHIEVEMENTS,
   CERTIFICATES,
@@ -190,7 +191,7 @@ export function CredentialsSection() {
           <div className="lg:col-span-4">
             <div className="h-full rounded-[6px] border border-[var(--border-hairline)] bg-[var(--bg-canvas)] p-3">
               <Image
-                src="/images/pruthvi-award.jpg"
+                src={withBasePath("/images/pruthvi-award.jpg")}
                 alt="Pruthvi Krishna N G receiving a Certificate of Excellence and medal on stage"
                 width={500}
                 height={340}

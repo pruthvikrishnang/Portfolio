@@ -5,11 +5,12 @@ import Image from "next/image";
 import { ArrowDownRight, Check, Copy, FileDown, Github, Linkedin } from "lucide-react";
 import { SITE_CONFIG } from "@/data/site";
 import { useActiveRole } from "@/components/RoleContext";
+import { withBasePath } from "@/lib/paths";
 
 export function HeroSection() {
   const { activeRole } = useActiveRole();
   const activeRoleLabel = activeRole.label;
-  const activeResumeHref = activeRole.resumeFile;
+  const activeResumeHref = withBasePath(activeRole.resumeFile);
   const [copied, setCopied] = useState(false);
   const [tilt, setTilt] = useState({ rx: 0, ry: 0, gx: 50, gy: 50, active: false });
 
@@ -154,7 +155,7 @@ export function HeroSection() {
                 className="group relative overflow-hidden rounded-[4px] border border-[var(--border-hairline)] bg-[var(--bg-elevated)] transition-transform duration-200 ease-out hover:border-[var(--accent-primary)]"
               >
                 <Image
-                  src="/images/pruthvi-studio.jpg"
+                  src={withBasePath("/images/pruthvi-studio.jpg")}
                   alt="Portrait of Pruthvi Krishna N G in a blue blazer"
                   width={600}
                   height={600}
