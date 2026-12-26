@@ -5,17 +5,28 @@ import { SITE_CONFIG } from "@/data/site";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.canonicalBaseUrl),
   title: {
-    default: `${SITE_CONFIG.name} — Applied AI & Full-Stack Engineer`,
+    default: `${SITE_CONFIG.name} (pruthvikrishnang) — Applied AI & Full-Stack Engineer`,
     template: `%s | ${SITE_CONFIG.name}`,
   },
-  description: SITE_CONFIG.openingStatement,
+  description: `${SITE_CONFIG.name} (pruthvikrishnang): ${SITE_CONFIG.openingStatement}`,
+  keywords: [
+    "pruthvikrishnang",
+    "Pruthvi Krishna N G",
+    "Pruthvi Krishna NG",
+    "Applied AI Engineer",
+    "LLM Engineer",
+    "Full-Stack Developer",
+    "RV University",
+  ],
+  authors: [{ name: SITE_CONFIG.name, url: SITE_CONFIG.canonicalBaseUrl }],
+  creator: SITE_CONFIG.name,
   alternates: {
     canonical: SITE_CONFIG.canonicalBaseUrl,
   },
   openGraph: {
     type: "website",
     url: SITE_CONFIG.canonicalBaseUrl,
-    title: `${SITE_CONFIG.name} — Applied AI & Full-Stack Engineer`,
+    title: `${SITE_CONFIG.name} (pruthvikrishnang) — Applied AI & Full-Stack Engineer`,
     description: SITE_CONFIG.openingStatement,
     siteName: SITE_CONFIG.name,
     images: [
@@ -29,7 +40,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE_CONFIG.name} — Applied AI & Full-Stack Engineer`,
+    title: `${SITE_CONFIG.name} (pruthvikrishnang) — Applied AI & Full-Stack Engineer`,
     description: SITE_CONFIG.openingStatement,
     images: ["/images/pruthvi-studio.jpg"],
   },
@@ -59,6 +70,8 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "Person",
     name: SITE_CONFIG.name,
+    alternateName: ["pruthvikrishnang", "Pruthvi Krishna NG", "Pruthvi Krishna N.G."],
+    identifier: "pruthvikrishnang",
     url: SITE_CONFIG.canonicalBaseUrl,
     email: `mailto:${SITE_CONFIG.email}`,
     jobTitle: "Applied AI & Full-Stack Engineer",
