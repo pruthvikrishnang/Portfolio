@@ -1,0 +1,113 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+6 0 obj << /Length 7800 >> stream
+0.05 g BT /F2 16.5 Tf 40 762.0 Td (PRUTHVI KRISHNA N G) Tj ET
+0.22 g BT /F2 9.2 Tf 40 748.0 Td (Student Researcher \(AI/ML & Systems\)  |  B.Tech \(Hons.\) CSE \(AI/ML, Finance Minor\), RV University) Tj ET
+0.32 g BT /F1 8.2 Tf 40 736.0 Td (+91 9113931354  |  pruthvikrishnang3@gmail.com  |  Bengaluru, India  |  github.com/pruthvikrishnang  |  linkedin.com/in/pruthvikrishnang) Tj ET
+0.1 G 1 w 40 731.0 m 572 731.0 l S
+0.05 g BT /F2 9 Tf 40 720.5 Td (SUMMARY) Tj ET
+0.25 G 0.75 w 40 717.3 m 572 717.3 l S
+0.15 g BT /F1 8.6 Tf 40 707.3 Td (Second-year B.Tech CSE \(AI/ML, Finance minor\) student with a 9.19 CGPA and RV University Merit Scholarship) Tj ET
+0.15 g BT /F1 8.6 Tf 40 696.4 Td (\(rank 30/56\). Research-oriented builder focusing on sensor ML, leakage-free evaluation, multi-agent routing,) Tj ET
+0.15 g BT /F1 8.6 Tf 40 685.5 Td (and privacy-first local computation across software and embedded hardware.) Tj ET
+0.05 g BT /F2 9 Tf 40 667.1 Td (TECHNICAL SKILLS) Tj ET
+0.25 G 0.75 w 40 663.9 m 572 663.9 l S
+0.08 g BT /F2 8.6 Tf 40 653.9 Td (ML & Evaluation:) Tj ET
+0.18 g BT /F1 8.6 Tf 116 653.9 Td ( Python, scikit-learn, NumPy, 5-fold cross-validation, leakage prevention, feature) Tj ET
+0.18 g BT /F1 8.6 Tf 50 643.3 Td (engineering, pytest) Tj ET
+0.08 g BT /F2 8.6 Tf 40 632.7 Td (AI & Agents:) Tj ET
+0.18 g BT /F1 8.6 Tf 97 632.7 Td ( Google ADK 2.0, Gemini API, Vertex AI, DeepMind Small Language Model labs, CLI coding agents) Tj ET
+0.08 g BT /F2 8.6 Tf 40 622.1 Td (Embedded & IoT:) Tj ET
+0.18 g BT /F1 8.6 Tf 111.25 622.1 Td ( ESP32, ESP8266, RP2040, Arduino, MicroPython, MFRC522 RFID, MQTT, Wokwi, Cisco Packet) Tj ET
+0.18 g BT /F1 8.6 Tf 50 611.5 Td (Tracer) Tj ET
+0.08 g BT /F2 8.6 Tf 40 600.9 Td (Web & Cloud:) Tj ET
+0.18 g BT /F1 8.6 Tf 97 600.9 Td ( JavaScript, TypeScript, Node.js, MySQL, Streamlit, Google Cloud \(BigQuery, Cloud Run, GKE\)) Tj ET
+0.05 g BT /F2 9 Tf 40 582.8 Td (EXPERIENCE) Tj ET
+0.25 G 0.75 w 40 579.6 m 572 579.6 l S
+0.08 g BT /F2 8.9 Tf 40 569.6 Td (Operations Core Team Member, Iterium Club \(RV University\)) Tj ET
+0.35 g BT /F1 8.1 Tf 496 569.6 Td (Oct 2026 - Present) Tj ET
+0.15 g BT /F2 8.6 Tf 43 559.6 Td (-) Tj ET
+0.15 g BT /F1 8.6 Tf 52 559.6 Td (Coordinate club operations, planning, schedules, and cross-team execution for campus activities.) Tj ET
+0.08 g BT /F2 8.9 Tf 40 548.0 Td (Developer, Early-Stage Startup \(name withheld\)) Tj ET
+0.35 g BT /F1 8.1 Tf 496 548.0 Td (Sep 2026 - Present) Tj ET
+0.15 g BT /F2 8.6 Tf 43 538.0 Td (-) Tj ET
+0.15 g BT /F1 8.6 Tf 52 538.0 Td (Built a Progressive Web App from scratch with a small team; designed and shipped multiple screens and) Tj ET
+0.15 g BT /F1 8.6 Tf 52 527.4 Td (end-to-end features.) Tj ET
+0.08 g BT /F2 8.9 Tf 40 515.8 Td (Developer & Tech Stack Researcher, Early-Stage Startup \(name withheld\)) Tj ET
+0.35 g BT /F1 8.1 Tf 496 515.8 Td (Jun 2026 - Present) Tj ET
+0.15 g BT /F2 8.6 Tf 43 505.8 Td (-) Tj ET
+0.15 g BT /F1 8.6 Tf 52 505.8 Td (Building a cross-platform iOS/Android app \(React Native Expo\); evaluated and chose the tech stack for each) Tj ET
+0.15 g BT /F1 8.6 Tf 52 495.2 Td (layer.) Tj ET
+0.08 g BT /F2 8.9 Tf 40 483.6 Td (Tech Core Team Member, Agent Blazer Club \(RV University\)) Tj ET
+0.35 g BT /F1 8.1 Tf 500 483.6 Td (Jul 2026 - Present) Tj ET
+0.15 g BT /F2 8.6 Tf 43 473.6 Td (-) Tj ET
+0.15 g BT /F1 8.6 Tf 52 473.6 Td (Collaborate with the core tech team on technical sessions, tooling, and event execution.) Tj ET
+0.05 g BT /F2 9 Tf 40 455.5 Td (SELECTED PROJECTS) Tj ET
+0.25 G 0.75 w 40 452.3 m 572 452.3 l S
+0.08 g BT /F2 9 Tf 40 442.3 Td (AI-Driven Hydraulic System Health Prediction) Tj ET
+0.35 g BT /F1 8.1 Tf 259.2 442.3 Td (\(Python, scikit-learn, Streamlit, pytest\)) Tj ET
+0.15 g BT /F2 8.6 Tf 43 431.8 Td (-) Tj ET
+0.15 g BT /F1 8.6 Tf 52 431.8 Td (Predicted hydraulic cooler health \(1.57% test RMSE, R2 0.9986\) on 2,205 UCI sensor cycles with strict) Tj ET
+0.15 g BT /F1 8.6 Tf 52 421.2 Td (target-leakage exclusion.) Tj ET
+0.15 g BT /F2 8.6 Tf 43 410.6 Td (-) Tj ET
+0.15 g BT /F1 8.6 Tf 52 410.6 Td (Cut Ridge CV RMSE by 9.2% \(5.17% to 4.70%\) via calculus-based features and gradient descent from scratch;) Tj ET
+0.15 g BT /F1 8.6 Tf 52 400.0 Td (backed by 21 unit tests.) Tj ET
+0.08 g BT /F2 9 Tf 40 388.4 Td (Smart Home Automation & RFID Library Automation) Tj ET
+0.35 g BT /F1 8.1 Tf 273.6 388.4 Td (\(ESP32, NodeMCU, MFRC522, MQTT, Apps Script\)) Tj ET
+0.15 g BT /F2 8.6 Tf 43 377.9 Td (-) Tj ET
+0.15 g BT /F1 8.6 Tf 52 377.9 Td (Built multi-sensor ESP32 automation with PWA MQTT control \(invited to XERJ Corpus Hub\) and contactless) Tj ET
+0.15 g BT /F1 8.6 Tf 52 367.3 Td (RFID logging \(RVU exhibition\).) Tj ET
+0.08 g BT /F2 9 Tf 40 355.7 Td (AI Customer Support Agent & Capsule Hub) Tj ET
+0.35 g BT /F1 8.1 Tf 235.2 355.7 Td (\(Google ADK 2.0, Gemini  |  Browser Extension\)) Tj ET
+0.15 g BT /F2 8.6 Tf 43 345.2 Td (-) Tj ET
+0.15 g BT /F1 8.6 Tf 52 345.2 Td (Designed a graph-based query classification and specialist routing agent, plus Capsule Hub for cross-LLM) Tj ET
+0.15 g BT /F1 8.6 Tf 52 334.6 Td (context transfer \(AI Lounge invite\).) Tj ET
+0.08 g BT /F2 9 Tf 40 323.0 Td (Dell Pulse: System Health Intelligence Engine) Tj ET
+0.35 g BT /F1 8.1 Tf 264 323.0 Td (\(Python, Streamlit, psutil, NumPy\)) Tj ET
+0.15 g BT /F2 8.6 Tf 43 312.5 Td (-) Tj ET
+0.15 g BT /F1 8.6 Tf 52 312.5 Td (Built an on-device monitor turning live CPU, RAM, and disk metrics into adaptive-baseline health scores) Tj ET
+0.15 g BT /F1 8.6 Tf 52 301.9 Td (with zero cloud dependency.) Tj ET
+0.05 g BT /F2 9 Tf 40 282.8 Td (EDUCATION) Tj ET
+0.25 G 0.75 w 40 279.6 m 572 279.6 l S
+0.08 g BT /F2 9 Tf 40 269.6 Td (B.Tech \(Hons.\) CSE \(AI/ML, Finance minor\) - RV University, Bengaluru) Tj ET
+0.35 g BT /F1 8.1 Tf 520 269.6 Td (2025 - 2029) Tj ET
+0.15 g BT /F2 8.6 Tf 43 259.1 Td (-) Tj ET
+0.15 g BT /F1 8.6 Tf 52 259.1 Td (CGPA: 9.19 after first year \(Sem 1: 9.04, Sem 2: 9.33\). Merit Scholarship 2025-26: ranked 30th of 56) Tj ET
+0.15 g BT /F1 8.6 Tf 52 248.5 Td (recipients.) Tj ET
+0.15 g BT /F2 8.6 Tf 43 237.9 Td (-) Tj ET
+0.15 g BT /F1 8.6 Tf 52 237.9 Td (Class XII \(Karnataka State Board, 2025\): 95.16% | Class X \(CISCE, 2023\): 94.4%) Tj ET
+0.05 g BT /F2 9 Tf 40 219.8 Td (CERTIFICATIONS, HONORS & LEADERSHIP) Tj ET
+0.25 G 0.75 w 40 216.6 m 572 216.6 l S
+0.15 g BT /F2 8.6 Tf 43 206.6 Td (-) Tj ET
+0.15 g BT /F1 8.6 Tf 52 206.6 Td (Google Cloud Arcade Participant: Legend tier \(120+ points, 150+ skill & game badges across GenAI, Data,) Tj ET
+0.15 g BT /F1 8.6 Tf 52 196.0 Td (Infra, Security\).) Tj ET
+0.15 g BT /F2 8.6 Tf 43 185.4 Td (-) Tj ET
+0.15 g BT /F1 8.6 Tf 52 185.4 Td (Certifications: Google Level 3 GenAI, Intro to GenAI Studio, Azure AI Fundamentals, Microsoft AI Skills,) Tj ET
+0.15 g BT /F1 8.6 Tf 52 174.8 Td (Kaggle 5-Day AI Agents, Analytics Vidhya Claude Code, Nasscom GenAI Literacy, IBM SkillsBuild Networking,) Tj ET
+0.15 g BT /F1 8.6 Tf 52 164.2 Td (SAP AI Fundamentals, HP LIFE Cybersecurity, Deloitte Tech Simulation.) Tj ET
+0.15 g BT /F2 8.6 Tf 43 153.6 Td (-) Tj ET
+0.15 g BT /F1 8.6 Tf 52 153.6 Td (Competitions: Codequezt #29 Rank #98 of ~10,000; CareerVerse Rank #30 of 15,000+ \(Gold Top 1%\); CodeCon) Tj ET
+0.15 g BT /F1 8.6 Tf 52 143.0 Td (2025 Round 1 in 1st & 2nd sems \(Top 20 of 500+\); Circuitrix 3.0 Round 2; Abacus Competition Winner) Tj ET
+0.15 g BT /F1 8.6 Tf 52 132.4 Td (\(twice\).) Tj ET
+0.15 g BT /F2 8.6 Tf 43 121.8 Td (-) Tj ET
+0.15 g BT /F1 8.6 Tf 52 121.8 Td (Leadership & Languages: Tech Core Team \(Agent Blazer Club\) & Operations Core Team \(Iterium Club\); Academic) Tj ET
+0.15 g BT /F1 8.6 Tf 52 111.2 Td (Captain & Sports Team Lead \(2 years\); The Hindu STEP Score 8 \(CEFR B2\); Fluent in English, Kannada,) Tj ET
+0.15 g BT /F1 8.6 Tf 52 100.6 Td (Telugu, Tamil, Hindi.) Tj ET
+endstream endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+8248
+%%EOF
