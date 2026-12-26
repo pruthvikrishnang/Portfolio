@@ -48,6 +48,9 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  verification: {
+    google: "Yledopr4D78dmN68Rpjurb2uMbd6khOhcQLSu6MxlaE",
+  },
 };
 
 const themeInitScript = `
