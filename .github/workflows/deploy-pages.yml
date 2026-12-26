@@ -30,7 +30,7 @@ jobs:
         env:
           STATIC_EXPORT: "true"
           NEXT_PUBLIC_BASE_PATH: "/${{ github.event.repository.name }}"
-          NEXT_PUBLIC_SITE_URL: "https://portfolio-lac-one-l0z53e2lrt.vercel.app"
+          NEXT_PUBLIC_SITE_URL: "https://pruthvikrishnang.vercel.app"
           GITHUB_TOKEN: ${{ secrets.GH_PORTFOLIO_TOKEN }}
         run: npm run build:pages
       - uses: actions/upload-pages-artifact@v3
