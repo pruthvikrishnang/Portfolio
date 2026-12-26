@@ -4,10 +4,10 @@
 3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >> endobj
 4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
 5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
-6 0 obj << /Length 7795 >> stream
+6 0 obj << /Length 7818 >> stream
 0.05 g BT /F2 16.5 Tf 40 762.0 Td (PRUTHVI KRISHNA N G) Tj ET
-0.22 g BT /F2 9.2 Tf 40 748.0 Td (Full-Stack Developer  |  B.Tech \(Hons.\) CSE \(AI/ML, Finance Minor\), RV University) Tj ET
-0.32 g BT /F1 8.2 Tf 40 736.0 Td (+91 9113931354  |  pruthvikrishnang3@gmail.com  |  Bengaluru, India  |  github.com/pruthvikrishnang  |  linkedin.com/in/pruthvikrishnang) Tj ET
+0.22 g BT /F2 9 Tf 40 748.0 Td (Full-Stack Developer  |  B.Tech \(Hons.\) CSE \(AI/ML, Finance Minor\), RV University  |  Bengaluru) Tj ET
+0.32 g BT /F1 7.9 Tf 40 736.0 Td (pruthvikrishnang.vercel.app  |  github.com/pruthvikrishnang  |  linkedin.com/in/pruthvikrishnang  |  pruthvikrishnang3@gmail.com  |  +91 9113931354) Tj ET
 0.1 G 1 w 40 731.0 m 572 731.0 l S
 0.05 g BT /F2 9 Tf 40 720.5 Td (SUMMARY) Tj ET
 0.25 G 0.75 w 40 717.3 m 572 717.3 l S
@@ -109,5 +109,5 @@ xref
 0000000396 00000 n 
 trailer << /Size 7 /Root 1 0 R >>
 startxref
-8243
+8266
 %%EOF
