@@ -162,13 +162,20 @@ export function HireMeSignalBus() {
                 Matching Projects
               </p>
               <div className="flex flex-wrap gap-2">
-                {activeRole.highlightedProjects.map((repo) => (
+                {activeRole.highlightedProjects.map((slug) => (
                   <a
-                    key={repo}
-                    href="#projects"
-                    className="font-mono-tech inline-flex items-center gap-1 rounded-[4px] border border-[var(--border-hairline)] bg-[var(--bg-surface)] px-2.5 py-1 text-xs text-[var(--ink-primary)] transition-colors duration-150 hover:border-[var(--border-strong)]"
+                    key={slug}
+                    href={`#${slug}`}
+                    onClick={() => {
+                      if (typeof window !== "undefined") {
+                        window.dispatchEvent(
+                          new CustomEvent("open-project-card", { detail: slug })
+                        );
+                      }
+                    }}
+                    className="font-mono-tech inline-flex items-center gap-1 rounded-[4px] border border-[var(--border-hairline)] bg-[var(--bg-surface)] px-2.5 py-1 text-xs text-[var(--ink-primary)] transition-colors duration-150 hover:border-[var(--accent-primary)] hover:text-[var(--accent-primary)]"
                   >
-                    <span>{repo}</span>
+                    <span>{slug}</span>
                     <ExternalLink className="h-3 w-3 text-[var(--ink-muted)]" />
                   </a>
                 ))}

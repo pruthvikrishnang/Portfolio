@@ -6,7 +6,6 @@ interface GitHubRepoApi {
   html_url: string;
   homepage: string | null;
   description: string | null;
-  stargazers_count: number;
   language: string | null;
   pushed_at: string;
   topics?: string[];
@@ -43,34 +42,40 @@ export async function getPortfolioProjects(): Promise<PortfolioProject[]> {
 
     // Merge curated entries with live GitHub metadata
     const merged: PortfolioProject[] = PORTFOLIO_PROJECTS.map((item) => {
+      if (!item.repoName) return item;
       const live = byName.get(item.repoName.toLowerCase());
       if (!live) return item;
       return {
         ...item,
-        repoUrl: live.html_url || item.repoUrl,
-        demoUrl: live.homepage || item.demoUrl || null,
-        stars: live.stargazers_count,
-        language: live.language,
+        repo: live.html_url || item.repo,
+        demo: live.homepage || item.demo || null,
         fallbackUpdatedAt: live.pushed_at || item.fallbackUpdatedAt,
         isLiveFromGitHub: true,
       };
     });
 
     // Also include any extra repo tagged with `portfolio` topic not in curated list
-    const curatedNames = new Set(PORTFOLIO_PROJECTS.map((p) => p.repoName.toLowerCase()));
+    const curatedNames = new Set(
+      PORTFOLIO_PROJECTS.map((p) => p.repoName?.toLowerCase()).filter(Boolean)
+    );
+    let nextOrder = PORTFOLIO_PROJECTS.length + 1;
+
     for (const r of repos) {
       if (!r.fork && r.topics?.includes("portfolio") && !curatedNames.has(r.name.toLowerCase())) {
         merged.push({
           slug: r.name.toLowerCase(),
           repoName: r.name,
-          title: r.name.replace(/[-_]/g, " "),
+          name: r.name.replace(/[-_]/g, " "),
+          summary: r.description || "Shipped open-source repository on GitHub.",
+          badges: ["GitHub"],
+          highlights: [],
           problem: r.description || "Shipped open-source repository on GitHub.",
           built: r.description || "Built and maintained on GitHub.",
           stack: r.language ? [r.language] : ["GitHub"],
-          repoUrl: r.html_url,
-          demoUrl: r.homepage || null,
-          stars: r.stargazers_count,
-          language: r.language,
+          repo: r.html_url,
+          demo: r.homepage || null,
+          roles: [],
+          order: nextOrder++,
           fallbackUpdatedAt: r.pushed_at,
           isLiveFromGitHub: true,
         });

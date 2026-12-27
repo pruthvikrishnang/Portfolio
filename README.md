@@ -37,3 +37,8 @@ npm run typecheck
 npm run build        # Vercel / Node server build
 npm run build:pages  # Static export to ./out for GitHub Pages
 ```
+
+## Adding a New Project
+
+Each project lives in its own typed file under `src/data/projects/`. Follow [.agents/skills/adding-a-new-project/SKILL.md](.agents/skills/adding-a-new-project/SKILL.md) for the template, verification steps, and date-sync checklist.
+

@@ -37,10 +37,10 @@ export const ROLES: RoleProfile[] = [
       "Streamlit",
     ],
     highlightedProjects: [
-      "capsule-hub-extension",
+      "capsule-hub",
       "customer-support-agent",
-      "Hydraulic-System-Health",
-      "Dell-Pulse",
+      "hydraulic-system-health",
+      "dell-pulse",
     ],
     proofPoints: [
       { label: "Community Invite", value: "AI Lounge (via Capsule Hub)" },
@@ -66,10 +66,10 @@ export const ROLES: RoleProfile[] = [
       "C / C++",
     ],
     highlightedProjects: [
-      "capsule-hub-extension",
-      "FreelanceHub-2.0",
-      "Dell-Pulse",
-      "battery-gaurd",
+      "capsule-hub",
+      "freelancehub-2",
+      "dell-pulse",
+      "battery-guard",
     ],
     proofPoints: [
       { label: "Competitive Coding", value: "Codequezt #29 Rank #98 / ~10,000" },
@@ -95,10 +95,10 @@ export const ROLES: RoleProfile[] = [
       "Firebase",
     ],
     highlightedProjects: [
-      "FreelanceHub-2.0",
-      "Smart_Home_Automation",
-      "capsule-hub-extension",
-      "GPA_calci",
+      "freelancehub-2",
+      "smart-home-automation",
+      "capsule-hub",
+      "gpa-calci",
     ],
     proofPoints: [
       { label: "Startup Delivery", value: "PWA + Cross-Platform Mobile App" },
@@ -124,8 +124,8 @@ export const ROLES: RoleProfile[] = [
       "Wokwi & Packet Tracer",
     ],
     highlightedProjects: [
-      "Hydraulic-System-Health",
-      "Smart_Home_Automation",
+      "hydraulic-system-health",
+      "smart-home-automation",
       "customer-support-agent",
       "rfid-library-automation",
     ],
@@ -152,9 +152,9 @@ export const ROLES: RoleProfile[] = [
       "CLI Coding Agents",
     ],
     highlightedProjects: [
-      "capsule-hub-extension",
-      "Dell-Pulse",
-      "GPA_calci",
+      "capsule-hub",
+      "dell-pulse",
+      "gpa-calci",
     ],
     proofPoints: [
       { label: "English Proficiency", value: "The Hindu STEP Score 8 (B2)" },

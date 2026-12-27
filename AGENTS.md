@@ -18,7 +18,7 @@ Follow `.agents/skills/signal-bus-portfolio/SKILL.md` strictly:
 All portfolio content is typed and separated from UI components in `src/data/`:
 - `src/data/site.ts` — Name, bio, links, daily tools, CLI workflow, canonical base URL.
 - `src/data/roles.ts` — 5 target roles (`applied-ai`, `sde`, `full-stack`, `researcher`, `content-media`) powering `/for/[role]` and the `HireMeSignalBus`.
-- `src/data/projects.ts` + `src/lib/github.ts` — Curated projects merged with live GitHub repo data (with cached fallback).
+- `src/data/projects/` + `src/lib/github.ts` — One typed file per project (`src/data/projects/<slug>.ts`, exported via `src/data/projects/index.ts`), merged with live GitHub repo data (with cached fallback). Follow `.agents/skills/adding-a-new-project/SKILL.md` when adding projects.
 - `src/lib/github-contributions.ts` — Fetches GitHub's 52-week contribution calendar (GraphQL with `GITHUB_TOKEN`, public contributions fallback, or safe offline fallback).
 - `src/data/skills.ts` — Proven skills (each with a verification link) and `LEARNING_SKILLS`.
 - `src/data/credentials.ts` — 4 experiences in exact order (`Iterium Club Oct 2026–Present`, `Startup PWA Sep 2026–Present`, `Startup React Native Jun 2026–Present`, `Agent Blazer Club Jul 2026–Present`), education (`9.19 CGPA`), honors, and 24 certificates.
